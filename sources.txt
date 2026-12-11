@@ -1,0 +1,20 @@
+# Where each uncovered app's icon comes from (scope.md 2026-10-28). Apps not listed use mapping.txt.
+#   own  = (none any more: our hand-drawn icons are in keep.txt -- the pack leaves them alone)
+#   mono = its themed (monochrome) layer, traced
+cc.agentlabs.opencode             mono
+com.comrade.quicktaprelay         mono
+com.comrade.trackpadrelay         mono
+com.daitj.easycontrolfork.app     mono
+com.github.umercodez.sensorspot   mono
+com.kn.paper_foss_theme           mono
+com.mayank.rucky                  mono
+com.termux.cybersyn.stub1         mono
+com.termux.cybersyn.stub2         mono
+dev.argus                         mono
+dev.brgr.outspoke                 mono
+eu.hxreborn.phdp                  mono
+eu.hxreborn.qsboundlesstiles      mono
+invalid.lena.scrcpy               mono
+sh.hnet.comfychair                mono
+app.smallthingz.reverb            mono
+dev.renkinProject.renkinpack      mono

@@ -1,0 +1,17 @@
+cc.agentlabs.opencode cmd_cc_agentlabs_opencode
+com.comrade.quicktaprelay cmd_com_comrade_quicktaprelay
+com.comrade.trackpadrelay cmd_com_comrade_trackpadrelay
+com.daitj.easycontrolfork.app cmd_com_daitj_easycontrolfork_app
+com.github.umercodez.sensorspot cmd_com_github_umercodez_sensorspot
+com.kn.paper_foss_theme cmd_com_kn_paper_foss_theme
+com.mayank.rucky cmd_com_mayank_rucky
+com.termux.cybersyn.stub1 cmd_com_termux_cybersyn_stub1
+com.termux.cybersyn.stub2 cmd_com_termux_cybersyn_stub2
+dev.argus cmd_dev_argus
+dev.brgr.outspoke cmd_dev_brgr_outspoke
+eu.hxreborn.phdp cmd_eu_hxreborn_phdp
+eu.hxreborn.qsboundlesstiles cmd_eu_hxreborn_qsboundlesstiles
+invalid.lena.scrcpy cmd_invalid_lena_scrcpy
+sh.hnet.comfychair cmd_sh_hnet_comfychair
+app.smallthingz.reverb cmd_app_smallthingz_reverb
+dev.renkinProject.renkinpack cmd_dev_renkinproject_renkinpack

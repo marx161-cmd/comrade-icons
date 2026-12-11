@@ -1,0 +1,11 @@
+# Apps the pack NEVER themes: their own hand-drawn icons stay (user 2026-10-28: "that also
+# overrides our own icons we made ourselves"). Every appfilter entry for them is removed.
+com.termux.broadcast
+com.termux.cybersyn
+com.termux.jdsp
+com.termux.mpv
+com.termux.plenum
+com.termux.spectreboard
+com.termux.udttsr
+com.homelab.captions
+com.termux

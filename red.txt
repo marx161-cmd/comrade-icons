@@ -1,0 +1,33 @@
+# RED (the UI's #FC0060) = the main suite (user 2026-10-28): every app we built, every app we added
+# to the ROM (APPS_MANIFEST ship=yes), YouTube, YouTube Music, Claude, Gemini, Shizuku, OwnDroid, Dhizuku.
+app.alextran.immich
+codes.dreaming.cloudmedia
+com.bintianqi.owndroid
+com.mixplorer
+com.termux
+com.termux.api
+com.termux.boot
+com.termux.broadcast
+com.termux.cybersyn
+com.termux.cybersyn.stub1
+com.termux.cybersyn.stub2
+com.termux.diana.root.noir
+com.termux.jdsp
+com.termux.mpv
+com.termux.plenum
+com.termux.shadereditor
+com.termux.spectreboard
+com.termux.udttsr
+com.termux.vlc
+com.termux.widget
+com.termux.window
+com.comrade.quicktaprelay
+com.comrade.trackpadrelay
+com.homelab.captions
+dev.jaimin.auraorbit.lite
+com.google.android.youtube
+com.google.android.apps.youtube.music
+com.anthropic.claude
+com.google.android.apps.bard
+moe.shizuku.privileged.api
+com.rosan.dhizuku
